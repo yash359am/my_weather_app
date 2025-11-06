@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app">
+        <h1>Weather</h1>
+        <form id="weather-form" autocomplete="off">
+            <input id="city-input" type="text" placeholder="Enter city (e.g., London)" aria-label="City name" />
+            <select id="units-select" aria-label="Units">
+                <option value="metric">Celsius</option>
+                <option value="imperial">Fahrenheit</option>
+            </select>
+            <button type="submit">Get Weather</button>
+        </form>
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+
+        <section id="result" class="result hidden" aria-live="polite">
+            <div class="header">
+                <h2 id="location">—</h2>
+                <div id="updated">—</div>
+            </div>
+            <div class="current">
+                <div class="temp" id="temp">—</div>
+                <div class="details">
+                    <div id="desc">—</div>
+                    <div id="feels">—</div>
+                    <div id="wind">—</div>
+                    <div id="humidity">—</div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <small>
+                Data by <a href="https://openweathermap.org/" target="_blank" rel="noreferrer noopener">OpenWeather</a>
+            </small>
+        </footer>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+    <noscript>Please enable JavaScript to use this app.</noscript>
+    
+</body>
+</html>
+
+
